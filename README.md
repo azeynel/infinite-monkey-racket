@@ -38,6 +38,14 @@ The source code is available on GitHub:
 
 https://github.com/azeynel/infinite-monkey-racket
 
+### Additional Example
+
+`random-text-example.rkt` is a simple introductory program that generates a random text of 10,000 characters using the same 27-symbol alphabet.
+
+It splits the generated text into words, displays the words and their lengths, and counts how many words contain five or fewer letters.
+
+This program is intended as a small demonstration of random text generation, not as an efficient implementation for large-scale experiments.
+
 ## Latest Experiment
 
 The latest experiment generated:
